@@ -1,0 +1,19 @@
+{
+  "name": "formiguinhas-bistro-doceria",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "migrate": "node server.js --migrate",
+    "test": "node --test test/*.unit.test.js",
+    "test:e2e": "node --test test/e2e.test.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.15.3"
+  }
+}
